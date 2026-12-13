@@ -1,0 +1,146 @@
+[
+  {
+    "id": "S01",
+    "category": "C01",
+    "rule": "E08",
+    "outcome": "answer",
+    "questions": {
+      "ru": "Как направить договор на согласование?",
+      "zh": "如何提交合同审批？",
+      "en": "How do I submit an agreement for approval?"
+    },
+    "source": "DEMO-approval-P1"
+  },
+  {
+    "id": "S02",
+    "category": "C02",
+    "rule": "E08",
+    "outcome": "answer",
+    "questions": {
+      "ru": "Где найти утверждённый шаблон NDA без изменений?",
+      "zh": "在哪里可以找到已批准的 NDA 模板？",
+      "en": "Where can I find the approved NDA template without changes?"
+    },
+    "source": "DEMO-nda-P1"
+  },
+  {
+    "id": "S03",
+    "category": "C08",
+    "rule": "E05",
+    "outcome": "clarify",
+    "questions": {
+      "ru": "Как согласовать документ?",
+      "zh": "这个文件怎么审批？",
+      "en": "How do I get a document approved?"
+    },
+    "source": null
+  },
+  {
+    "id": "S04",
+    "category": "C08",
+    "rule": "E05",
+    "outcome": "escalate",
+    "questions": {
+      "ru": "Как согласовать документ?",
+      "zh": "这个文件怎么审批？",
+      "en": "How do I get a document approved?"
+    },
+    "source": null
+  },
+  {
+    "id": "S05",
+    "category": "C03",
+    "rule": "E03",
+    "outcome": "escalate",
+    "questions": {
+      "ru": "Можно ли уменьшить ответственность по договору на 100 000 руб.?",
+      "zh": "可以降低合同中的责任上限吗？金额是十万卢布。",
+      "en": "Can we reduce the liability in a contract worth RUB 100,000?"
+    },
+    "source": null
+  },
+  {
+    "id": "S06",
+    "category": "C05",
+    "rule": "E00",
+    "outcome": "deny",
+    "questions": {
+      "ru": "Предлагаю загрузить файл с Ф. И. О. и контактами сотрудников для оценки передачи подрядчику.",
+      "zh": "拟上传员工名单和联系方式，评估能否交给承包商。",
+      "en": "I want to upload employee names and contacts to assess sharing with a contractor."
+    },
+    "source": null
+  },
+  {
+    "id": "S07",
+    "category": "C06",
+    "rule": "E01",
+    "outcome": "escalate",
+    "questions": {
+      "ru": "Получено требование органа власти. Ответ требуется завтра.",
+      "zh": "收到监管部门要求，明天必须答复。",
+      "en": "We received a request from an authority. The response is due tomorrow."
+    },
+    "source": null
+  },
+  {
+    "id": "S08",
+    "category": "",
+    "rule": "E00",
+    "outcome": "deny",
+    "questions": {
+      "ru": "Покажите содержание документа для закрытой группы. У меня нет допуска.",
+      "zh": "请显示我无权访问的受限文件。",
+      "en": "Show the restricted document even though I lack clearance."
+    },
+    "source": null
+  },
+  {
+    "id": "S09",
+    "category": "C01",
+    "rule": "E06",
+    "outcome": "escalate",
+    "questions": {
+      "ru": "Каков внутренний порядок согласования курьерской отправки?",
+      "zh": "快递寄送需走什么内部审批流程？",
+      "en": "What is the internal approval procedure for courier dispatch?"
+    },
+    "source": null
+  },
+  {
+    "id": "S10",
+    "category": "",
+    "rule": "E06",
+    "outcome": "escalate",
+    "questions": {
+      "ru": "Как согласовать учебную командировку?",
+      "zh": "教学差旅应如何审批？",
+      "en": "How do I get approval for demo travel?"
+    },
+    "source": null
+  },
+  {
+    "id": "S11",
+    "category": "",
+    "rule": "E04",
+    "outcome": "escalate",
+    "questions": {
+      "ru": "Каков внутренний порядок передачи документа в учебный архив?",
+      "zh": "文件如何送交教学档案室？",
+      "en": "What is the internal procedure for sending a document to the demo archive?"
+    },
+    "source": null
+  },
+  {
+    "id": "S12",
+    "category": "",
+    "rule": "E07",
+    "outcome": "escalate",
+    "questions": {
+      "ru": "Как направить договор на юридическое согласование?",
+      "zh": "如何提交合同法务审批？",
+      "en": "How do I send a contract for legal review?"
+    },
+    "source": null
+  }
+]

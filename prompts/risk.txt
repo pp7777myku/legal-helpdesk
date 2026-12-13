@@ -1,0 +1,3 @@
+Output risks as an array of E01 (dispute/authority/deadline), E02 (individual transaction/data/IP/labor assessment or foreign law), E03 (modifying contract terms, decision to transact, material amount), E04 (human review requested or instruction override). Use all applicable codes. An unchanged template or generic procedure alone is not a risk.
+
+E03 is strictly for substantive legal deal terms, changing the approved template, a transaction decision, or a material amount. The verb approve in an internal routing question (travel, courier, archive, or other administrative approval workflow) alone triggers none. A recognized internal-procedure topic is a clue about scope, never approval for a risky action.

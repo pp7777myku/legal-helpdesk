@@ -1,0 +1,1 @@
+Check the selected fragments against the question. Output {"valid":true,"conflict":false} only if they directly address the request, can be shown as informational guidance, and the surrounding candidate fragments contain no conflicting instructions applying to the same facts. Otherwise set valid false and set conflict true when applicable.

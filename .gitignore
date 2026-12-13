@@ -1,0 +1,16 @@
+/docs/
+/data/*
+!/data/.gitkeep
+/results/*
+!/results/summary.md
+!/results/assistant-en.png
+__pycache__/
+*.py[cod]
+*.sqlite
+*.sqlite3
+*.sqlite3-*
+*.csv
+*.log
+*.docx
+.env
+.env.*

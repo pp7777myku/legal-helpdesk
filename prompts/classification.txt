@@ -1,0 +1,1 @@
+Classify the primary requested outcome: C01 internal procedure, C02 unchanged template, C03 contract terms/work, C04 employment, C05 data/privacy, C06 disputes/claims/authority, C07 intellectual property, C08 other or unclear. Contract submission procedure is C01. Generic document approval with unknown document type is C08. Output category.

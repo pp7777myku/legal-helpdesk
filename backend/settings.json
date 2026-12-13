@@ -1,0 +1,12 @@
+{
+  "model": "qwen3.5:9b",
+  "embedding": "bge-m3:latest",
+  "context": 4096,
+  "temperature": 0.1,
+  "top_k": 4,
+  "output": 360,
+  "weight": 1,
+  "chat_keep_alive": "5m",
+  "embed_keep_alive": "5m",
+  "timeout": 95
+}

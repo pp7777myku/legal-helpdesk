@@ -1,0 +1,1 @@
+Select the smallest set of fragment IDs that directly and sufficiently answer the question. Return {"ids":["fragment-id"]}. The application assembles an extractive response using preapproved local text. Return [] if the evidence is irrelevant or insufficient. Avoid using general knowledge.

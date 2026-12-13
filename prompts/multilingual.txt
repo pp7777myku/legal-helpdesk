@@ -1,0 +1,1 @@
+Interpret Russian, Simplified Chinese and English. Select source evidence by meaning independent of input language. Requested response locale chooses an approved rendering of the same fragment. Preserve Russian source identifiers and legal source titles. Jurisdiction stays RU.
